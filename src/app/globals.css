@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #fff5e7;
+  --ivory-deep: #f4e7d3;
+  --ivory-border: #e4d4bd;
+  --ink: #141311;
+  --ink-muted: #4b463e;
+  --tangerine: #ff681d;
+  --guava: #ffa2ba;
+  --ultramarine: #2848e8;
+  --citron: #dfff59;
+}
+
+@theme inline {
+  --color-ivory: var(--ivory);
+  --color-ivory-deep: var(--ivory-deep);
+  --color-ivory-border: var(--ivory-border);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-tangerine: var(--tangerine);
+  --color-guava: var(--guava);
+  --color-ultramarine: var(--ultramarine);
+  --color-citron: var(--citron);
+  --font-display: var(--font-bricolage), "Bricolage Grotesque", system-ui, sans-serif;
+  --font-serif-italic: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--ivory);
+  color: var(--ink);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem; /* 17px base */
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem; /* 18px desktop */
+  }
+}
+
+/* Tabular numerals everywhere numbers matter */
+.tabular-nums,
+table,
+time,
+[data-tabular] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reading measure helper (~60–70ch) */
+.measure-prose {
+  max-width: 65ch;
+}
+
+/* Editorial display font helper */
+.font-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.font-italic-accent {
+  font-family: var(--font-serif-italic);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Crisp, unmistakable keyboard focus across light & dark surfaces */
+:focus-visible {
+  outline: 3px solid var(--ultramarine);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.on-dark :focus-visible,
+[data-surface="dark"] :focus-visible,
+[data-surface="ultramarine"] :focus-visible {
+  outline-color: var(--citron);
+}
+
+/* Contact-sheet sprocket rail aesthetic */
+.proof-rail {
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0 10px,
+    rgba(20, 19, 17, 0.14) 10px 18px,
+    transparent 18px 28px
+  );
+  height: 6px;
+}
+
+/* Subtle paper grain border card */
+.paper-frame {
+  border: 1px solid rgba(20, 19, 17, 0.14);
+  background-color: var(--ivory);
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--ivory);
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}

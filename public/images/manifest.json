@@ -1,0 +1,164 @@
+{
+  "hero-wolf": {
+    "src": "/images/hero-wolf.webp",
+    "srcSm": "/images/hero-wolf-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "peel-session-hero": {
+    "src": "/images/peel-session-hero.webp",
+    "srcSm": "/images/peel-session-hero-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "split-time-hero": {
+    "src": "/images/split-time-hero.webp",
+    "srcSm": "/images/split-time-hero-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "home-receipt": {
+    "src": "/images/home-receipt.webp",
+    "srcSm": "/images/home-receipt-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "about-worktable": {
+    "src": "/images/about-worktable.webp",
+    "srcSm": "/images/about-worktable-sm.webp",
+    "width": 1344,
+    "height": 756
+  },
+  "contact-playkey": {
+    "src": "/images/contact-playkey.webp",
+    "srcSm": "/images/contact-playkey-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "not-found-wolf": {
+    "src": "/images/not-found-wolf.webp",
+    "srcSm": "/images/not-found-wolf-sm.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  "svc-micro": {
+    "src": "/images/svc-micro.webp",
+    "srcSm": "/images/svc-micro-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "svc-macro": {
+    "src": "/images/svc-macro.webp",
+    "srcSm": "/images/svc-macro-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "svc-pr-meme": {
+    "src": "/images/svc-pr-meme.webp",
+    "srcSm": "/images/svc-pr-meme-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "svc-voice": {
+    "src": "/images/svc-voice.webp",
+    "srcSm": "/images/svc-voice-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "svc-maintenance": {
+    "src": "/images/svc-maintenance.webp",
+    "srcSm": "/images/svc-maintenance-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "svc-crm": {
+    "src": "/images/svc-crm.webp",
+    "srcSm": "/images/svc-crm-sm.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "peel-pour-detail": {
+    "src": "/images/peel-pour-detail.webp",
+    "srcSm": "/images/peel-pour-detail-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "enquiry-desk-hero": {
+    "src": "/images/enquiry-desk-hero.webp",
+    "srcSm": "/images/enquiry-desk-hero-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-barter": {
+    "src": "/images/svc-barter.webp",
+    "srcSm": "/images/svc-barter-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-regional": {
+    "src": "/images/svc-regional.webp",
+    "srcSm": "/images/svc-regional-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-store-visit": {
+    "src": "/images/svc-store-visit.webp",
+    "srcSm": "/images/svc-store-visit-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-ugc": {
+    "src": "/images/svc-ugc.webp",
+    "srcSm": "/images/svc-ugc-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-ai-video": {
+    "src": "/images/svc-ai-video.webp",
+    "srcSm": "/images/svc-ai-video-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-seo": {
+    "src": "/images/svc-seo.webp",
+    "srcSm": "/images/svc-seo-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-website": {
+    "src": "/images/svc-website.webp",
+    "srcSm": "/images/svc-website-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-software": {
+    "src": "/images/svc-software.webp",
+    "srcSm": "/images/svc-software-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-automation": {
+    "src": "/images/svc-automation.webp",
+    "srcSm": "/images/svc-automation-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-ats": {
+    "src": "/images/svc-ats.webp",
+    "srcSm": "/images/svc-ats-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-company-dash": {
+    "src": "/images/svc-company-dash.webp",
+    "srcSm": "/images/svc-company-dash-sm.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "svc-sales-purchase": {
+    "src": "/images/svc-sales-purchase.webp",
+    "srcSm": "/images/svc-sales-purchase-sm.webp",
+    "width": 1600,
+    "height": 1200
+  }
+}
