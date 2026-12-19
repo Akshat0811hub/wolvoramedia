@@ -198,13 +198,9 @@ export function BrandsAndProofSection({ compact = false }: { compact?: boolean }
             </span>
             <h2
               id="brands-showcase-heading"
-              className="font-editorial mt-3 text-3xl font-extrabold leading-[1.02] text-ink sm:text-5xl"
+              className="font-editorial mt-3 text-3xl font-extrabold leading-tight text-ink sm:text-5xl"
             >
-              Built for ambitious{" "}
-              <em className="font-italic-accent font-normal text-[1.12em]">
-                brands
-              </em>{" "}
-              &amp; modern founders.
+              Built for ambitious brands &amp; modern founders.
             </h2>
           </div>
 

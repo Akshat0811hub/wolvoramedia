@@ -44,12 +44,8 @@ export default function AboutPage() {
             <span className="inline-block rounded-full border-2 border-ink bg-guava px-3.5 py-1 font-mono text-xs font-extrabold uppercase tracking-[0.14em] text-ink">
               About Wolvora Media
             </span>
-            <h1 className="font-editorial mt-4 text-4xl font-extrabold leading-[1.0] text-ink sm:text-6xl lg:text-[4.4rem]">
-              The campaign and the callback belong in the{" "}
-              <em className="font-italic-accent font-normal text-[1.12em]">
-                same
-              </em>{" "}
-              conversation.
+            <h1 className="font-editorial mt-4 text-4xl font-extrabold leading-[1.03] text-ink sm:text-6xl">
+              The campaign and the callback belong in the same conversation.
             </h1>
             <p className="measure-prose mt-5 text-lg leading-relaxed text-ink-muted sm:text-xl">
               Wolvora Media brings creators, designers and developers around the
@@ -93,9 +89,7 @@ export default function AboutPage() {
           Working together
         </span>
         <h2 className="font-editorial mt-2 text-3xl font-extrabold text-ink sm:text-5xl">
-          Three habits we protect on{" "}
-          <em className="font-italic-accent font-normal text-[1.12em]">every</em>{" "}
-          brief.
+          Three habits we protect on every brief.
         </h2>
 
         <div className="mt-8 grid gap-6 md:grid-cols-3">

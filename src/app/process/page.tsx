@@ -17,12 +17,8 @@ export default function ProcessPage() {
         <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
           Process · Campaign &amp; Build tracks
         </span>
-        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.02] text-ink sm:text-6xl">
-          Here’s what you’ll see{" "}
-          <em className="font-italic-accent font-normal text-[1.1em]">
-            along
-          </em>{" "}
-          the way.
+        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.03] text-ink sm:text-6xl">
+          Here’s what you’ll see along the way.
         </h1>
         <p className="measure-prose mt-4 text-lg text-ink-muted">
           Switch between our Campaign and Build tracks below. Every stage lists

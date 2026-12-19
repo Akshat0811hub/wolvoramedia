@@ -18,11 +18,8 @@ export default function ContactPage() {
         <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
           Start a project
         </span>
-        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.02] text-ink sm:text-6xl">
-          What are we{" "}
-          <em className="font-italic-accent font-normal text-[1.1em]">
-            making?
-          </em>
+        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.03] text-ink sm:text-6xl">
+          What are we making?
         </h1>
         <p className="measure-prose mt-4 text-lg text-ink-muted sm:text-xl">
           Tell us what you want someone to do, or what your team keeps doing by

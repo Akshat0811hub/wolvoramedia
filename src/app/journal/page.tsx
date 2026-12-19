@@ -15,11 +15,8 @@ export default function JournalPage() {
         <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
           Journal · Creator practice · Design · Systems
         </span>
-        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.02] text-ink sm:text-6xl">
-          Inside the{" "}
-          <em className="font-italic-accent font-normal text-[1.12em]">
-            edit.
-          </em>
+        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.03] text-ink sm:text-6xl">
+          Inside the edit.
         </h1>
         <p className="measure-prose mt-4 text-lg text-ink-muted">
           Working notes, annotated templates and crop decisions from the studio

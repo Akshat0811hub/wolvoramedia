@@ -17,11 +17,8 @@ export default function ServicesDirectoryPage() {
         <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
           Services directory · 4 families · 18 services
         </span>
-        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.02] text-ink sm:text-6xl">
-          What do you want to make{" "}
-          <em className="font-italic-accent font-normal text-[1.1em]">
-            happen?
-          </em>
+        <h1 className="font-editorial mt-3 text-4xl font-extrabold leading-[1.03] text-ink sm:text-6xl">
+          What do you want to make happen?
         </h1>
         <p className="measure-prose mt-4 text-lg text-ink-muted">
           Choose the outcome you need below, or search by tool or problem. Every

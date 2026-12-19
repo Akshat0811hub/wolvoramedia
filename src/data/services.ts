@@ -1390,11 +1390,11 @@ export const SERVICES: ServiceItem[] = [
       "contacts",
       "dashboard",
     ],
-    heroImage: "/images/svc-crm.webp",
+    heroImage: "/images/dash-crm.webp",
     heroAlt:
-      "Overhead view of an open linen sales notebook with citron and tangerine page tabs, mechanical pencil and kraft enquiry cards",
+      "Anonymised production Sales CRM workspace showing leads table, stage tags, follow-up alerts and quick Call/WhatsApp controls",
     heroCaption:
-      "Studio concept — moving marked-up notebook leads into a shared, searchable enquiry pipeline.",
+      "Real CRM build (client logos, names and exact values blurred for confidentiality) — leads, owners and follow-ups in one clean queue.",
     detailImage: "/images/det-crm-sales.webp",
     detailAlt:
       "Ultramarine desk telephone beside a guava-pink message slip and brass pen on ivory surface",
@@ -1477,11 +1477,11 @@ export const SERVICES: ServiceItem[] = [
       "hr",
       "jobs",
     ],
-    heroImage: "/images/svc-ats.webp",
+    heroImage: "/images/dash-ats.webp",
     heroAlt:
-      "Sharply lit stack of matte paper interview folders in citron, warm ivory and charcoal held with brass binder clips",
+      "Anonymised production Applicant Tracking System workspace showing ATS Assistant, quick-action cards, CV timeline chart and hiring funnel KPIs",
     heroCaption:
-      "Studio concept — structured candidate folders keeping reviews, interview notes and scheduling together.",
+      "Real ATS build (company branding, recruiter names and exact figures blurred for confidentiality) — keeping hiring organised and human-led.",
     detailImage: "/images/det-interview-notes.webp",
     detailAlt:
       "Operations desk with wooden clipboard, rubber stamp and neatly sorted paper stacks",
@@ -1565,11 +1565,11 @@ export const SERVICES: ServiceItem[] = [
       "sales",
       "executive",
     ],
-    heroImage: "/images/svc-company-dash.webp",
+    heroImage: "/images/dash-verification.webp",
     heroAlt:
-      "Sunlit studio conference table with three ceramic espresso cups, colour-coded wooden planning blocks in citron, ultramarine and tangerine, and an open brass-bound ledger",
+      "Anonymised production Operations & Verification dashboard showing case status pipeline, company progress bars and MIS billing controls",
     heroCaption:
-      "Studio concept — one Monday table serving three distinct operational perspectives from the same verified numbers.",
+      "Real operations dashboard build (client company names and case counts blurred for confidentiality) — live status tracking and one-click MIS exports.",
     detailImage: "/images/det-server-monitor.webp",
     detailAlt:
       "Kraft shipping carton with citron stockroom tag beside carbonless receipt pad",

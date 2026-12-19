@@ -21,8 +21,7 @@ export function HomeCropFlip() {
             id="home-journal-heading"
             className="font-editorial mt-2 text-3xl font-extrabold text-ink sm:text-4xl"
           >
-            Which frame makes you{" "}
-            <em className="font-italic-accent font-normal text-[1.12em]">stop?</em>
+            Which frame makes you stop?
           </h2>
         </div>
 

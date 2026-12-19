@@ -129,10 +129,9 @@ export function FollowEnquiryDemo() {
             </span>
             <h2
               id="follow-enquiry-heading"
-              className="font-editorial mt-4 text-3xl font-extrabold leading-[1.05] text-ink sm:text-5xl"
+              className="font-editorial mt-4 text-3xl font-extrabold leading-tight text-ink sm:text-5xl"
             >
-              Follow <em className="font-italic-accent font-normal text-[1.1em]">one</em>{" "}
-              enquiry across both sides of the counter.
+              Follow one enquiry across both sides of the counter.
             </h2>
             <p className="measure-prose mt-4 text-base text-ink-muted sm:text-lg">
               Most agencies stop at the post. Most software teams never see the

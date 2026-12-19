@@ -8,8 +8,8 @@ interface EditorialHeadlineProps {
 }
 
 /**
- * Sets display headlines in heavy Bricolage Grotesque while accenting one
- * chosen expressive word in Instrument Serif Italic.
+ * Sets consistent, clean display headlines in Bricolage Grotesque with subtle
+ * colour/underline emphasis instead of jarring mid-sentence font-family switches.
  */
 export function EditorialHeadline({
   text,
@@ -33,9 +33,9 @@ export function EditorialHeadline({
   return (
     <Tag className={`font-editorial text-balance ${className}`}>
       {before}
-      <em className="font-italic-accent font-normal text-[1.09em] leading-none">
+      <span className="underline decoration-current/35 decoration-4 underline-offset-4">
         {match}
-      </em>
+      </span>
       {after}
     </Tag>
   );

@@ -21,11 +21,8 @@ export default function WorkPage() {
             <span className="inline-block rounded-full border-2 border-ink bg-tangerine px-3.5 py-1 font-mono text-xs font-extrabold uppercase tracking-[0.14em] text-ink">
               Selected studies · Clearly labelled studio concepts
             </span>
-            <h1 className="font-editorial mt-4 text-5xl font-extrabold leading-[0.96] text-ink sm:text-7xl">
-              In the{" "}
-              <em className="font-italic-accent font-normal text-[1.12em]">
-                edit.
-              </em>
+            <h1 className="font-editorial mt-4 text-4xl font-extrabold leading-[1.02] text-ink sm:text-6xl">
+              In the edit.
             </h1>
             <p className="measure-prose mt-4 text-lg text-ink-muted sm:text-xl">
               Three original studio studies showing how creator campaigns,
