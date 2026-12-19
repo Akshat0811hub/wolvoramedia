@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, XCircle } from "lucide-react";
 import { AboutWorktableClient } from "@/components/about/AboutWorktableClient";
+import { BrandsAndProofSection } from "@/components/home/BrandsAndProofSection";
 import { KineticMarquee } from "@/components/KineticMarquee";
 import { WolvoraLogo } from "@/components/WolvoraLogo";
 
@@ -82,6 +83,9 @@ export default function AboutPage() {
         textClass="text-ink"
         accentDotClass="bg-ink"
       />
+
+      {/* Featured brand & category showcase */}
+      <BrandsAndProofSection compact />
 
       {/* How the studio works + Playful PLM-style "What you get vs What you skip" */}
       <section className="mx-auto max-w-[1380px] px-4 py-16 sm:px-6 lg:px-8">

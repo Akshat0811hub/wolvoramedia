@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowUpRight, Play, Sparkles } from "lucide-react";
 import { HomeHeroAndReel } from "@/components/home/HomeHeroAndReel";
+import { BrandsAndProofSection } from "@/components/home/BrandsAndProofSection";
 import { FollowEnquiryDemo } from "@/components/home/FollowEnquiryDemo";
 import { HomeCropFlip } from "@/components/home/HomeCropFlip";
 import { KineticMarquee } from "@/components/KineticMarquee";
@@ -31,6 +32,9 @@ export default function HomePage() {
         textClass="text-ivory"
         accentDotClass="bg-tangerine"
       />
+
+      {/* Brands & categories showcase + studio impact proof + audience voices */}
+      <BrandsAndProofSection />
 
       {/* 3. In the edit — two big asymmetric covers + quieter systems project */}
       <section

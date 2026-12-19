@@ -162,7 +162,7 @@ export const SERVICES: ServiceItem[] = [
       "Open tangerine cardboard mailer box with crinkled ivory tissue paper, a blank card, and a chilled guava citrus can on a wooden kitchen counter",
     heroCaption:
       "Studio concept — Peel Session Saturday pop-up seeding box photographed on a domestic kitchen counter before unboxing.",
-    detailImage: "/images/peel-pour-detail.webp",
+    detailImage: "/images/det-packaging-box.webp",
     detailAlt:
       "Close-up of sparkling blood-orange citrus soda pouring over ice cubes in crisp window light",
     detailCaption:
@@ -248,12 +248,12 @@ export const SERVICES: ServiceItem[] = [
       "Mechanical stopwatch, folded trail route sheet and worn running shoe outsole arranged on warm ivory paper with a tangerine accent",
     heroCaption:
       "Studio concept — three distinct running creator perspectives: the pacing coach, the Saturday club organiser and the outsole tester.",
-    detailImage: "/images/split-time-hero.webp",
+    detailImage: "/images/det-influencer-flatlay.webp",
     detailAlt:
       "Wrinkled ultramarine cobalt race bib with citron tape beside a dusty running shoe on sunlit gravel",
     detailCaption:
       "Detail frame — tactile race-day evidence that signals credibility inside a tight community.",
-    deliverableImage: "/images/svc-store-visit.webp",
+    deliverableImage: "/images/split-time-hero.webp",
     deliverableAlt:
       "Creator filming a sunlit neighbourhood shopfront entrance on a handheld gimbal",
     deliverableCaption:
@@ -334,12 +334,12 @@ export const SERVICES: ServiceItem[] = [
       "Backstage studio floor gaffer tape talent mark, lighting stand and glossy contact-sheet proof prints on a tangerine table",
     heroCaption:
       "Studio concept — backstage production contact sheet balancing lighting checks, framing marks and talent sign-off.",
-    detailImage: "/images/peel-session-hero.webp",
+    detailImage: "/images/det-creator-camera.webp",
     detailAlt:
       "Chilled matte guava beverage can on striped tangerine-and-ivory towel with fresh blood oranges",
     detailCaption:
       "Detail frame — hero product frame locked before talent arrives on set so lighting and props stay consistent.",
-    deliverableImage: "/images/peel-pour-detail.webp",
+    deliverableImage: "/images/det-video-edit.webp",
     deliverableAlt:
       "Sparkling blood-orange drink pouring from chilled guava can into a ribbed glass over ice",
     deliverableCaption:
@@ -423,12 +423,12 @@ export const SERVICES: ServiceItem[] = [
       "Sunlit neighbourhood corner café and independent soda shopfront with terracotta tiles, striped tangerine awning and potted citrus tree",
     heroCaption:
       "Studio concept — daylight neighbourhood framing showing how setting and signage cues anchor local trust.",
-    detailImage: "/images/home-receipt.webp",
+    detailImage: "/images/det-local-market.webp",
     detailAlt:
       "Orange-stained market pop-up paper receipt on ivory board with blood orange peel and brass clip",
     detailCaption:
       "Detail frame — neighbourhood Saturday market cues that ground copy in how people actually talk about weekend plans.",
-    deliverableImage: "/images/svc-store-visit.webp",
+    deliverableImage: "/images/home-receipt.webp",
     deliverableAlt:
       "Creator filming a bright independent shopfront doorway with a handheld gimbal",
     deliverableCaption:
@@ -511,12 +511,12 @@ export const SERVICES: ServiceItem[] = [
       "Creator filming the sunlit entrance and display counter of an independent neighbourhood beverage shop on a handheld gimbal",
     heroCaption:
       "Studio concept — creator capturing the approach from sidewalk to counter in natural morning light (illustrative scene).",
-    detailImage: "/images/home-receipt.webp",
+    detailImage: "/images/det-store-counter.webp",
     detailAlt:
       "Orange-stained pop-up receipt on warm ivory board with fresh blood-orange peel",
     detailCaption:
       "Detail frame — counter handover and optional offer slip used to trace store-visit redemptions.",
-    deliverableImage: "/images/peel-session-hero.webp",
+    deliverableImage: "/images/det-creator-shoot.webp",
     deliverableAlt:
       "Chilled matte guava beverage can resting on tangerine-and-ivory striped terrycloth beside blood oranges",
     deliverableCaption:
@@ -602,12 +602,12 @@ export const SERVICES: ServiceItem[] = [
       "Creator hands holding a smartphone in bright window light to film a sparkling blood-orange drink in a ribbed glass",
     heroCaption:
       "Studio concept — domestic window-light filming setup capturing real texture, fizz and pour cadence.",
-    detailImage: "/images/peel-pour-detail.webp",
+    detailImage: "/images/det-creator-camera.webp",
     detailAlt:
       "Close-up of sparkling blood-orange soda pouring from chilled matte guava can over ice cubes",
     detailCaption:
       "Detail frame — second-two visual proof that earns attention even with phone sound muted.",
-    deliverableImage: "/images/svc-barter.webp",
+    deliverableImage: "/images/peel-pour-detail.webp",
     deliverableAlt:
       "Open tangerine mailer box with ivory tissue paper and chilled beverage can on wooden kitchen counter",
     deliverableCaption:
@@ -689,12 +689,12 @@ export const SERVICES: ServiceItem[] = [
       "Overhead director storyboard desk in guava pink and charcoal with blank storyboard cards, coloured lighting gels, clapperboard and studio microphone",
     heroCaption:
       "Studio concept — guava-and-ink storyboard desk showing script pacing, lighting gels and clear synthetic-media production notes.",
-    detailImage: "/images/peel-pour-detail.webp",
+    detailImage: "/images/det-podcast-mic.webp",
     detailAlt:
       "Sparkling citrus drink pouring over ice in crisp summer daylight",
     detailCaption:
       "Detail frame — real product photography composited beside the synthetic presenter so the physical product stays truthful.",
-    deliverableImage: "/images/svc-ugc.webp",
+    deliverableImage: "/images/det-video-edit.webp",
     deliverableAlt:
       "Creator hands framing a product shot in crisp natural window light",
     deliverableCaption:
@@ -777,12 +777,12 @@ export const SERVICES: ServiceItem[] = [
       "Neatly folded blank cream broadsheet newspaper proof beside fresh halved blood oranges and a pink highlighter on a guava-pink backdrop",
     heroCaption:
       "Studio concept — editorial proof sheet pairing newsroom discipline with sharp pop-culture timing.",
-    detailImage: "/images/peel-session-hero.webp",
+    detailImage: "/images/det-editorial-press.webp",
     detailAlt:
       "Condensation-covered matte guava soda can on tangerine-and-ivory striped terrycloth beside blood oranges",
     detailCaption:
       "Detail frame — press-kit hero photograph supplied cleanly alongside the story pitch (zero text baked in).",
-    deliverableImage: "/images/home-receipt.webp",
+    deliverableImage: "/images/det-influencer-flatlay.webp",
     deliverableAlt:
       "Orange-stained market pop-up receipt on warm ivory board with blood orange peel",
     deliverableCaption:
@@ -864,12 +864,12 @@ export const SERVICES: ServiceItem[] = [
       "Archival metal index-card filing box filled with tangerine, citron, guava and warm ivory index cards with divider tabs and a red grease pencil",
     heroCaption:
       "Studio concept — archival topic-card index illustrating how search intent maps cleanly to page hierarchy.",
-    detailImage: "/images/svc-website.webp",
+    detailImage: "/images/det-editorial-press.webp",
     detailAlt:
       "Physical layout proof sheet on an ultramarine studio table beside a brass loupe and laptop edge",
     detailCaption:
       "Detail frame — inspecting page structure, heading order and metadata before publishing.",
-    deliverableImage: "/images/about-worktable.webp",
+    deliverableImage: "/images/det-wireframe-sketch.webp",
     deliverableAlt:
       "Overhead studio worktable with shot lists, colour proof swatches and sketched architecture flows",
     deliverableCaption:
@@ -954,12 +954,12 @@ export const SERVICES: ServiceItem[] = [
       "Physical geometric layout proof sheet laid flat on an ultramarine studio table beside a brass loupe and aluminum laptop corner",
     heroCaption:
       "Studio concept — pairing print-proof editorial precision with live responsive web layout.",
-    detailImage: "/images/split-time-hero.webp",
+    detailImage: "/images/det-design-system.webp",
     detailAlt:
       "Wrinkled ultramarine race bib with citron tape beside a dusty running shoe on sunlit gravel",
     detailCaption:
       "Detail frame — carrying physical campaign colour and typography straight into responsive UI without losing legibility.",
-    deliverableImage: "/images/peel-session-hero.webp",
+    deliverableImage: "/images/det-mobile-ui.webp",
     deliverableAlt:
       "Chilled matte guava beverage can on striped towel beside blood oranges",
     deliverableCaption:
@@ -1040,12 +1040,12 @@ export const SERVICES: ServiceItem[] = [
       "Overhead view of an operations desk with wooden clipboard, vintage wood-and-brass rubber stamp, cobalt ink pad and paper stacks",
     heroCaption:
       "Studio concept — translating messy paper clipboards and rubber-stamp sign-offs into auditable digital workflows.",
-    detailImage: "/images/svc-automation.webp",
+    detailImage: "/images/det-code-review.webp",
     detailAlt:
       "Three colour-coded metal desktop letter trays in tangerine, ultramarine and citron holding crisp ivory routing slips",
     detailCaption:
       "Detail frame — clear handoff stages ensuring every request has one owner and one status.",
-    deliverableImage: "/images/svc-company-dash.webp",
+    deliverableImage: "/images/det-design-system.webp",
     deliverableAlt:
       "Sunlit conference table with three espresso cups, colour-coded wooden blocks and an open brass-bound ledger",
     deliverableCaption:
@@ -1128,12 +1128,12 @@ export const SERVICES: ServiceItem[] = [
       "Three colour-coded desktop letter trays in tangerine, ultramarine and citron arranged in diagonal steps holding ivory routing slips",
     heroCaption:
       "Studio concept — three physical routing trays representing capture, owner assignment and scheduled follow-up.",
-    detailImage: "/images/home-receipt.webp",
+    detailImage: "/images/det-automation-flow.webp",
     detailAlt:
       "Orange-stained market pop-up receipt resting on ivory board with blood orange peel",
     detailCaption:
       "Detail frame — matching incoming enquiry references so repeat submissions merge cleanly instead of creating clutter.",
-    deliverableImage: "/images/enquiry-desk-hero.webp",
+    deliverableImage: "/images/det-server-monitor.webp",
     deliverableAlt:
       "Sculptural ultramarine desk telephone beside a guava-pink message slip and brass pen on ivory table",
     deliverableCaption:
@@ -1216,12 +1216,12 @@ export const SERVICES: ServiceItem[] = [
       "Sculptural ultramarine cobalt desk telephone photographed against a vivid citron yellow studio paper backdrop",
     heroCaption:
       "Studio concept — ultramarine handset against citron sweep representing instant inbound answer and structured capture.",
-    detailImage: "/images/enquiry-desk-hero.webp",
+    detailImage: "/images/det-podcast-mic.webp",
     detailAlt:
       "Ultramarine desk telephone beside a guava-pink message slip and brass pen on warm ivory worktable",
     detailCaption:
       "Detail frame — translating natural spoken questions into structured enquiry type, requested time and callback preference.",
-    deliverableImage: "/images/svc-crm.webp",
+    deliverableImage: "/images/det-voice-call.webp",
     deliverableAlt:
       "Overhead open linen sales notebook with citron and tangerine page tabs and kraft enquiry cards",
     deliverableCaption:
@@ -1304,12 +1304,12 @@ export const SERVICES: ServiceItem[] = [
       "Close-up of a technician's ruled paper checklist with crisp checkmarks, neon sticky tabs and a steel ruler on an ultramarine surface",
     heroCaption:
       "Studio concept — disciplined maintenance checks paired with timestamped, plain-English operational logs.",
-    detailImage: "/images/svc-website.webp",
+    detailImage: "/images/det-server-monitor.webp",
     detailAlt:
       "Physical layout proof sheet on an ultramarine studio table beside a brass loupe and laptop corner",
     detailCaption:
       "Detail frame — verifying visual integrity and form submission paths after every scheduled dependency release.",
-    deliverableImage: "/images/svc-automation.webp",
+    deliverableImage: "/images/det-code-review.webp",
     deliverableAlt:
       "Three colour-coded desktop routing trays on warm ivory table",
     deliverableCaption:
@@ -1395,12 +1395,12 @@ export const SERVICES: ServiceItem[] = [
       "Overhead view of an open linen sales notebook with citron and tangerine page tabs, mechanical pencil and kraft enquiry cards",
     heroCaption:
       "Studio concept — moving marked-up notebook leads into a shared, searchable enquiry pipeline.",
-    detailImage: "/images/enquiry-desk-hero.webp",
+    detailImage: "/images/det-crm-sales.webp",
     detailAlt:
       "Ultramarine desk telephone beside a guava-pink message slip and brass pen on ivory surface",
     detailCaption:
       "Detail frame — connecting inbound phone slips and campaign source tags directly onto each CRM record.",
-    deliverableImage: "/images/svc-company-dash.webp",
+    deliverableImage: "/images/enquiry-desk-hero.webp",
     deliverableAlt:
       "Sunlit conference table with three espresso cups, colour-coded wooden blocks and an open brass-bound ledger",
     deliverableCaption:
@@ -1482,12 +1482,12 @@ export const SERVICES: ServiceItem[] = [
       "Sharply lit stack of matte paper interview folders in citron, warm ivory and charcoal held with brass binder clips",
     heroCaption:
       "Studio concept — structured candidate folders keeping reviews, interview notes and scheduling together.",
-    detailImage: "/images/svc-software.webp",
+    detailImage: "/images/det-interview-notes.webp",
     detailAlt:
       "Operations desk with wooden clipboard, rubber stamp and neatly sorted paper stacks",
     detailCaption:
       "Detail frame — consistent structured feedback checklists so hiring managers compare candidates fairly.",
-    deliverableImage: "/images/svc-company-dash.webp",
+    deliverableImage: "/images/det-automation-flow.webp",
     deliverableAlt:
       "Sunlit conference table with three espresso cups and open ledger books",
     deliverableCaption:
@@ -1570,12 +1570,12 @@ export const SERVICES: ServiceItem[] = [
       "Sunlit studio conference table with three ceramic espresso cups, colour-coded wooden planning blocks in citron, ultramarine and tangerine, and an open brass-bound ledger",
     heroCaption:
       "Studio concept — one Monday table serving three distinct operational perspectives from the same verified numbers.",
-    detailImage: "/images/svc-sales-purchase.webp",
+    detailImage: "/images/det-server-monitor.webp",
     detailAlt:
       "Kraft shipping carton with citron stockroom tag beside carbonless receipt pad",
     detailCaption:
       "Detail frame — every headline KPI links back to real operational records so questions get resolved in the meeting.",
-    deliverableImage: "/images/svc-maintenance.webp",
+    deliverableImage: "/images/det-crm-sales.webp",
     deliverableAlt:
       "Technician's neatly ruled paper checklist with sticky flags on an ultramarine surface",
     deliverableCaption:
@@ -1659,12 +1659,12 @@ export const SERVICES: ServiceItem[] = [
       "Close-up of a kraft corrugated shipping carton tagged with a bright citron stockroom label beside a carbonless receipt pad and barcode scanner",
     heroCaption:
       "Studio concept — tying physical stockroom labels and carbon-copy delivery slips directly into a live stock ledger.",
-    detailImage: "/images/home-receipt.webp",
+    detailImage: "/images/det-inventory-shelf.webp",
     detailAlt:
       "Orange-stained market pop-up paper receipt resting on ivory board with blood orange peel",
     detailCaption:
       "Detail frame — preserving source party, slip reference and date on every stock movement.",
-    deliverableImage: "/images/svc-company-dash.webp",
+    deliverableImage: "/images/det-packaging-box.webp",
     deliverableAlt:
       "Sunlit conference table with ceramic espresso cups and open ledger books",
     deliverableCaption:
