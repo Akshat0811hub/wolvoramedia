@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Search, X, ArrowUpRight, RotateCcw } from "lucide-react";
+import { Search, X, ArrowUpRight, RotateCcw, Play } from "lucide-react";
 import {
   SERVICE_FAMILIES,
   SERVICES,
@@ -35,7 +35,6 @@ export function ServicesDirectoryClient() {
   );
   const [query, setQuery] = useState(initialQuery);
 
-  // Sync URL query params cleanly without full page reloads
   useEffect(() => {
     const params = new URLSearchParams();
     if (activeFamily !== "all") params.set("family", activeFamily);
@@ -45,7 +44,6 @@ export function ServicesDirectoryClient() {
     window.history.replaceState(null, "", nextUrl);
   }, [activeFamily, query]);
 
-  // Also react if user clicks a header link with ?family=...
   useEffect(() => {
     const fam = searchParams.get("family") as FamilyId | null;
     const q = searchParams.get("q") || "";
@@ -94,7 +92,7 @@ export function ServicesDirectoryClient() {
     <div>
       {/* Four visitor-need cards mapping directly to the 4 families */}
       <section aria-label="Filter by visitor need" className="mt-8">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
           {SERVICE_FAMILIES.map((family) => {
             const selected = activeFamily === family.id;
             const isDark = family.inkOnColor === "#FFF5E7";
@@ -110,37 +108,32 @@ export function ServicesDirectoryClient() {
                 }
                 style={
                   selected
-                    ? {
-                        backgroundColor: family.color,
-                        color: family.inkOnColor,
-                      }
+                    ? { backgroundColor: family.color, color: family.inkOnColor }
                     : undefined
                 }
                 data-surface={selected && isDark ? "ultramarine" : undefined}
-                className={`flex min-h-[112px] flex-col justify-between rounded-2xl border-2 p-4 text-left transition-all ${
+                className={`flex min-h-[124px] flex-col justify-between rounded-2xl border-2 p-5 text-left transition-all ${
                   selected
-                    ? "border-ink shadow-[4px_4px_0_#141311]"
-                    : "border-ink/20 bg-ivory hover:border-ink"
+                    ? "border-ink shadow-[5px_5px_0_#141311] -translate-y-0.5"
+                    : "border-ink/20 bg-ivory hover:border-ink hover:-translate-y-0.5"
                 }`}
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider">
                     <span
-                      className="h-2.5 w-2.5 rounded-full border border-ink/25"
+                      className="h-3 w-3 rounded-full border border-ink/25"
                       style={{
-                        backgroundColor: selected
-                          ? family.inkOnColor
-                          : family.color,
+                        backgroundColor: selected ? family.inkOnColor : family.color,
                       }}
                       aria-hidden="true"
                     />
                     <span>{family.name}</span>
                   </span>
-                  <span className="font-mono text-[11px] opacity-80">
-                    {selected ? "Selected" : family.index}
+                  <span className="font-mono text-[11px] font-bold opacity-80">
+                    {selected ? "Active" : family.index}
                   </span>
                 </div>
-                <span className="font-editorial mt-2 text-xl font-extrabold leading-tight">
+                <span className="font-editorial mt-3 text-xl font-extrabold leading-tight">
                   {family.visitorNeed}
                 </span>
               </button>
@@ -149,10 +142,10 @@ export function ServicesDirectoryClient() {
         </div>
       </section>
 
-      {/* Search bar + common quick-search chips */}
+      {/* Search bar + quick-search chips */}
       <section
         aria-label="Search services"
-        className="mt-8 rounded-2xl border-2 border-ink bg-ivory-deep/65 p-4 sm:p-5"
+        className="mt-8 rounded-3xl border-2 border-ink bg-ivory-deep/75 p-4 shadow-[5px_5px_0_#141311] sm:p-6"
       >
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <div className="relative flex-1">
@@ -169,7 +162,7 @@ export function ServicesDirectoryClient() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search e.g. dashboard, AI receptionist, regional, UGC, stock, hiring…"
-              className="min-h-[50px] w-full rounded-xl border-2 border-ink bg-ivory pr-11 pl-12 text-base text-ink placeholder:text-ink-muted"
+              className="min-h-[52px] w-full rounded-xl border-2 border-ink bg-ivory pr-11 pl-12 text-base text-ink placeholder:text-ink-muted"
             />
             {query && (
               <button
@@ -187,7 +180,7 @@ export function ServicesDirectoryClient() {
             <button
               type="button"
               onClick={resetAll}
-              className="inline-flex min-h-[50px] shrink-0 items-center justify-center gap-1.5 rounded-xl border-2 border-ink bg-ivory px-4 text-sm font-bold text-ink hover:bg-citron"
+              className="inline-flex min-h-[52px] shrink-0 items-center justify-center gap-1.5 rounded-xl border-2 border-ink bg-citron px-5 text-sm font-extrabold text-ink hover:bg-tangerine"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               <span>Show all 18</span>
@@ -195,9 +188,9 @@ export function ServicesDirectoryClient() {
           )}
         </div>
 
-        <div className="mt-3 flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 font-mono text-[11px] uppercase tracking-wider text-ink-muted">
-            Common searches:
+        <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 font-mono text-[11px] font-bold uppercase tracking-wider text-ink-muted">
+            Quick jumps:
           </span>
           {QUICK_TERMS.map((term) => (
             <button
@@ -207,7 +200,7 @@ export function ServicesDirectoryClient() {
                 setActiveFamily("all");
                 setQuery(term);
               }}
-              className={`min-h-[32px] rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+              className={`min-h-[34px] rounded-full border-2 px-3 py-1 text-xs font-bold transition-colors ${
                 query.toLowerCase() === term.toLowerCase()
                   ? "border-ink bg-ink text-citron"
                   : "border-ink/20 bg-ivory text-ink hover:border-ink"
@@ -219,7 +212,7 @@ export function ServicesDirectoryClient() {
         </div>
       </section>
 
-      {/* Live results summary */}
+      {/* Results count */}
       <div className="mt-6 flex items-center justify-between gap-2 text-sm text-ink-muted">
         <p aria-live="polite" className="tabular-nums">
           Showing <strong className="text-ink">{filteredServices.length}</strong>{" "}
@@ -242,80 +235,111 @@ export function ServicesDirectoryClient() {
         </p>
       </div>
 
-      {/* Grouped real text links with one-line explanations */}
+      {/* Visually distinct Awwwards spread per family! */}
       {groupedFamilies.length > 0 ? (
-        <div className="mt-8 space-y-12">
-          {groupedFamilies.map(({ family, services }) => (
-            <section
-              key={family.id}
-              aria-labelledby={`family-heading-${family.id}`}
-              className="rounded-2xl border-2 border-ink bg-ivory p-5 sm:p-8"
-            >
-              <div className="flex flex-col justify-between gap-4 border-b border-ink/15 pb-5 md:flex-row md:items-end">
-                <div>
-                  <div className="flex items-center gap-2.5">
-                    <span
-                      className="inline-block rounded-full px-3 py-0.5 font-mono text-xs font-bold uppercase tracking-wider"
-                      style={{
-                        backgroundColor: family.color,
-                        color: family.inkOnColor,
-                      }}
-                    >
-                      Family {family.index} · {family.name}
+        <div className="mt-8 space-y-14">
+          {groupedFamilies.map(({ family, services }) => {
+            const isDarkFill = family.inkOnColor === "#FFF5E7";
+            return (
+              <section
+                key={family.id}
+                aria-labelledby={`family-heading-${family.id}`}
+                className="overflow-hidden rounded-3xl border-2 border-ink bg-ivory shadow-[8px_8px_0_#141311]"
+              >
+                {/* Family colour-blocked editorial header band */}
+                <div
+                  data-surface={isDarkFill ? "ultramarine" : undefined}
+                  style={{ backgroundColor: family.color, color: family.inkOnColor }}
+                  className="grid items-center gap-6 border-b-2 border-ink p-6 sm:p-8 lg:grid-cols-12"
+                >
+                  <div className="lg:col-span-8">
+                    <span className="font-mono text-xs font-extrabold uppercase tracking-[0.16em] opacity-85">
+                      Practice {family.index} · {family.name} ({services.length})
                     </span>
+                    <h2
+                      id={`family-heading-${family.id}`}
+                      className="font-editorial mt-2 text-3xl font-extrabold leading-tight sm:text-4xl"
+                    >
+                      {family.visitorNeed}
+                    </h2>
+                    <p className="measure-prose mt-2 text-base opacity-90">
+                      {family.description}
+                    </p>
                   </div>
-                  <h2
-                    id={`family-heading-${family.id}`}
-                    className="font-editorial mt-2 text-2xl font-extrabold text-ink sm:text-3xl"
-                  >
-                    {family.visitorNeed}
-                  </h2>
-                  <p className="measure-prose mt-1.5 text-sm text-ink-muted sm:text-base">
-                    {family.description}
-                  </p>
+
+                  <div className="hidden lg:col-span-4 lg:flex lg:justify-end">
+                    <img
+                      src={family.image.replace(/\.webp$/, "-sm.webp")}
+                      alt={family.imageAlt}
+                      width={260}
+                      height={170}
+                      loading="lazy"
+                      className="h-32 w-52 rounded-2xl border-2 border-ink object-cover shadow-[4px_4px_0_#141311]"
+                    />
+                  </div>
                 </div>
 
-                <span className="font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted tabular-nums">
-                  {services.length}{" "}
-                  {services.length === 1 ? "service" : "services"}
-                </span>
-              </div>
-
-              <ul className="mt-4 divide-y divide-ink/12">
-                {services.map((service) => (
-                  <li key={service.slug}>
+                {/* Rich visual service cards (real text links + photo thumb + one-line explanation + play tag) */}
+                <div className="grid gap-4 p-5 sm:p-7 md:grid-cols-2">
+                  {services.map((service) => (
                     <Link
+                      key={service.slug}
                       href={`/services/${service.slug}/`}
-                      className="group flex flex-col justify-between gap-3 py-4 transition-colors sm:flex-row sm:items-center sm:gap-6"
+                      className="group flex flex-col justify-between gap-4 rounded-2xl border-2 border-ink/15 bg-ivory-deep/45 p-4 transition-all hover:border-ink hover:bg-ivory hover:shadow-[4px_4px_0_#141311]"
                     >
-                      <div className="min-w-0">
-                        <div className="flex items-baseline gap-2.5">
-                          <span className="font-mono text-xs font-bold text-ink-muted tabular-nums">
-                            {service.number}
-                          </span>
-                          <span className="font-editorial text-lg font-extrabold text-ink group-hover:text-ultramarine sm:text-xl">
-                            {service.name}
+                      <div className="flex items-start gap-4">
+                        <div className="relative h-20 w-24 shrink-0 overflow-hidden rounded-xl border border-ink/20 bg-ivory">
+                          <img
+                            src={service.heroImage.replace(/\.webp$/, "-sm.webp")}
+                            alt={service.heroAlt}
+                            width={180}
+                            height={140}
+                            loading="lazy"
+                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                          />
+                          <span
+                            className="absolute right-1 bottom-1 inline-flex h-5 w-5 items-center justify-center rounded-full border border-ink"
+                            style={{
+                              backgroundColor: family.color,
+                              color: family.inkOnColor,
+                            }}
+                            aria-hidden="true"
+                          >
+                            <Play className="h-2.5 w-2.5 fill-current" />
                           </span>
                         </div>
-                        <p className="mt-1 pl-7 text-sm text-ink-muted sm:text-base">
-                          {service.shortDesc}
-                        </p>
+
+                        <div className="min-w-0 flex-1">
+                          <span className="font-mono text-[11px] font-bold text-ink-muted tabular-nums">
+                            {service.number}
+                          </span>
+                          <h3 className="font-editorial text-lg font-extrabold leading-snug text-ink group-hover:text-ultramarine">
+                            {service.name}
+                          </h3>
+                          <p className="mt-1 text-sm leading-snug text-ink-muted">
+                            {service.shortDesc}
+                          </p>
+                        </div>
                       </div>
 
-                      <span className="inline-flex shrink-0 items-center gap-1.5 pl-7 text-sm font-bold text-ink group-hover:text-ultramarine sm:pl-0">
-                        <span>Inspect &amp; try demo</span>
-                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                      </span>
+                      <div className="flex items-center justify-between border-t border-ink/10 pt-3 text-xs font-bold text-ink">
+                        <span className="truncate pr-2 text-ink-muted">
+                          {service.previewLine}
+                        </span>
+                        <span className="inline-flex shrink-0 items-center gap-1 text-ink group-hover:text-ultramarine">
+                          <span>Open</span>
+                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </span>
+                      </div>
                     </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
+                  ))}
+                </div>
+              </section>
+            );
+          })}
         </div>
       ) : (
-        /* Empty search state: reset + open project brief */
-        <div className="mt-10 rounded-2xl border-2 border-ink bg-ivory-deep/75 p-8 text-center">
+        <div className="mt-10 rounded-3xl border-2 border-ink bg-ivory-deep/75 p-8 text-center">
           <h2 className="font-editorial text-2xl font-extrabold text-ink">
             No service matches “{query}” yet.
           </h2>

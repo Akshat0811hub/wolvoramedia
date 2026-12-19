@@ -19,9 +19,9 @@ export function SiteFooter() {
           <div className="max-w-md space-y-5">
             <Link
               href="/"
-              className="inline-block rounded-md py-2 pr-4 transition-opacity hover:opacity-85"
+              className="inline-block rounded-2xl transition-transform hover:-rotate-1"
             >
-              <WolvoraLogo inverted />
+              <WolvoraLogo variant="stacked" inverted />
             </Link>
             <p className="text-base leading-relaxed text-ivory/80">
               Independent digital marketing and technology studio. We make
