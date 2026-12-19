@@ -40,7 +40,8 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  ...(siteConfig.baseUrl ? { metadataBase: new URL(siteConfig.baseUrl) } : {}),
+  metadataBase: new URL(siteConfig.baseUrl || "https://wolvoramedia.com"),
+  ...(siteConfig.baseUrl ? { alternates: { canonical: "./" } } : {}),
   title: {
     default: "Wolvora Media — Worth a replay.",
     template: "%s | Wolvora Media",
