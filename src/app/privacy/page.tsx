@@ -101,8 +101,8 @@ export default function PrivacyPage() {
               This site does not load third-party advertising pixels, marketing
               cookies or external video-player trackers. All studio photography
               and editorial assets are hosted directly as static WebP files on
-              the site’s own origin, and fonts are self-hosted via Next.js font
-              optimisation at build time.
+              the site’s own origin, and editorial web fonts are loaded cleanly
+              from Google Fonts stylesheets without advertising cookies.
             </p>
             <p className="mt-3 text-base leading-relaxed text-ink/90">
               If privacy-friendly analytics or embedded booking tools are added
