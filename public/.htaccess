@@ -1,5 +1,6 @@
 # Hostinger Apache / LiteSpeed configuration for Wolvora Media static export
-Options -MultiViews
+DirectoryIndex index.html
+Options -Indexes -MultiViews
 RewriteEngine On
 
 # Custom 404 page
