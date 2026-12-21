@@ -12,6 +12,15 @@ export const metadata: Metadata = {
     template: "%s | Wolvora Media",
   },
   description: siteConfig.description,
+  icons: {
+    icon: [
+      { url: "/favicon.ico?v=2", sizes: "any" },
+      { url: "/favicon-32x32.png?v=2", type: "image/png", sizes: "32x32" },
+      { url: "/favicon-192x192.png?v=2", type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: "/favicon.ico?v=2",
+    apple: "/apple-touch-icon.png?v=2",
+  },
   openGraph: {
     type: "website",
     siteName: "Wolvora Media",

@@ -115,10 +115,12 @@ await sharp(invertedRgba, { raw: { width, height, channels: 4 } })
   .webp({ quality: 92, lossless: false })
   .toFile(path.join(OUT_DIR, "wolvora-logo-full-inverted.webp"));
 
-// 2. Cropped wolf-over-play mark only (top ~64% of image, trimmed cleanly!)
-const markHeight = Math.round(height * 0.64);
+// 2. Cropped wolf-over-play mark only (top 61.5% + centered x-crop so zero W tips appear!)
+const markHeight = Math.round(height * 0.615);
+const markLeft = Math.round(width * 0.28);
+const markWidth = Math.round(width * 0.44);
 const normalMarkBuf = await sharp(normalRgba, { raw: { width, height, channels: 4 } })
-  .extract({ left: 0, top: 0, width, height: markHeight })
+  .extract({ left: markLeft, top: 0, width: markWidth, height: markHeight })
   .png()
   .toBuffer();
 
